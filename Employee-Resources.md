@@ -100,7 +100,6 @@ ___
     **Content:** ```json { status:400, message: "Invalid CPF Value"}``` 
 
   <br>
-  <br>
 
   * **Code:** 409 <br>
 
