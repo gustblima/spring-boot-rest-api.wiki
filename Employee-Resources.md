@@ -15,7 +15,7 @@
 * **Success:**
 
   * **Code:** 200
-    **Content:** `{ id : 1, name : "Jenny Hale", gender: "female", employerId : 3, employer:"Rastr", email : "jenny@random.com", cpf : "111.111.111-11", jobTitle : "Developer", seed: '1315135135' }`
+    **Content:** `{ id : 1, name : "Jenny Hale", gender: "female", employerId : 3, employer:"Rastr", email : "jenny@random.com", cpf : "11111111111", jobTitle : "Developer", seed: '1315135135' }`
 
 * **No Content:**
     * **Code:** 204
@@ -51,7 +51,7 @@ ___
             "employerId": 1,
             "employer": "Retrovee",
             "email": "gabrielle.park@example.com",
-            "cpf": "11111111111111",
+            "cpf": "11111111111",
             "jobTitle": "CEO",
             "seed": "748b50458d4835de"
         }
@@ -85,7 +85,7 @@ ___
 |`gender=string`| Employee's Gender <br> (``male`` or ``female``)| Yes|
 |`employerId=integer`| Company Id which <br> Employeer works | Yes|
 |`email=string`| Employee's Name| Yes|
-|`cpf=string`| Only numbers| No|
+|`cpf=string`| Only numbers, length = 11| No|
 |`jobTitle=string`| Employee's Job Title| No |
 |`seed=string`| Number from RandomUser| No|
 
