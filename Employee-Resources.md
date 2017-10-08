@@ -98,8 +98,11 @@ ___
 
   * **Code:** 400 <br>
     **Content:** ```json { status:400, message: "Invalid CPF Value"}``` 
+
   <br>
   <br>
+
   * **Code:** 409 <br>
+
     **Content:** ```json { status:409, message: "Duplicated Data Violation"}``` 
 ___
