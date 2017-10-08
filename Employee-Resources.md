@@ -71,11 +71,12 @@ ___
 
 **Create Employee**
 ----
-  Returns json data showing a list of employees.
+  Register a new employee
+  Returns json data showing the id of the new employee.
 
-| **Endpoint**  | **Method** |
-| --------------|------------|
-| /employees| `POST`|
+| **Endpoint**  | **Method** | **Consumes**|
+| --------------|------------|-------------|
+| /employees| `POST`|`application/json`|
 <br>
 
 | **Data Params**    |  **Description** | **Required** |
