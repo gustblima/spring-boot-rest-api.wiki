@@ -14,7 +14,7 @@
 
 * **Success:**
 
-  * **Code:** 200
+  * **Code:** 200 <br>
     **Content:** `{ id : 1, name : "Jenny Hale", gender: "female", employerId : 3, employer:"Rastr", email : "jenny@random.com", cpf : "11111111111", jobTitle : "Developer", seed: '1315135135' }`
 
 * **No Content:**
@@ -43,7 +43,7 @@ ___
 * **Success:**
 
   * **Code:** 200 <br>
-    **Content:** ```json {
+    **Content:** ``` {
     "content": [{ 
             "id": 1,
             "name": "gabrielle park",
@@ -92,17 +92,17 @@ ___
 * **Success:**
 
   * **Code:** 201 <br>
-    **Content:** ```json {
+    **Content:** ```{
     id:1 } ```
     
 * **Error:**
 
   * **Code:** 400 <br>
-    **Content:** ```json { status:400, message: "Invalid CPF Value"}``` 
+    **Content:** ```{ status:400, message: "Invalid CPF Value"}``` 
 
   <br>
 
   * **Code:** 409 <br>
 
-    **Content:** ```json { status:409, message: "Duplicated Data Violation"}``` 
+    **Content:** ```{ status:409, message: "Duplicated Data Violation"}``` 
 ___
