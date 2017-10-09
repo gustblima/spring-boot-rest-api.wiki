@@ -16,7 +16,7 @@
 * **Success:**
 
   * **Code:** 200 <br>
-    **Content:** ```json {
+    **Content:** ``` {
     "content": [ {
            "id": 1,
             "title": "Vehicles"
@@ -75,7 +75,7 @@ ___
 * **Error:**
 
   * **Code:** 400 <br>
-    **Content:** ```json { status:400, message: "Industry not found for id 53"}``` 
+    **Content:** ``` { status:400, message: "Industry not found for id 53"}``` 
 
   <br>
 ___
