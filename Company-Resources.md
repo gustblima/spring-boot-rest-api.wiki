@@ -50,7 +50,7 @@ ___
 * **Success:**
 
   * **Code:** 200 <br>
-    **Content:** ```json {
+    **Content:** ```{
     "content": [ {
             "id": 1,
             "industryId": 1,
@@ -96,19 +96,19 @@ ___
 * **Success:**
 
   * **Code:** 201 <br>
-    **Content:** ```json {
+    **Content:** ```{
     id:1 } ```
     
 * **Error:**
 
   * **Code:** 400 <br>
-    **Content:** ```json { status:400, message: "Invalid CNPJ Value"}``` 
+    **Content:** ```{ status:400, message: "Invalid CNPJ Value"}``` 
 
   <br>
 
   * **Code:** 409 <br>
 
-    **Content:** ```json { status:409, message: "Duplicated Data Violation"}``` 
+    **Content:** ```{ status:409, message: "Duplicated Data Violation"}``` 
 ___
 
 **List of Company's Employees**
@@ -130,7 +130,7 @@ ___
 * **Success:**
 
   * **Code:** 200 <br>
-    **Content:** ```json {
+    **Content:** ```{
     "content": [ {
             "id": 3,
             "name": "alisa laitinen",
@@ -154,7 +154,7 @@ ___
 * **Error:**
 
   * **Code:** 400 <br>
-    **Content:** ```json { status:400, message: "Company not found for id 53"}``` 
+    **Content:** ```{ status:400, message: "Company not found for id 53"}``` 
 
   <br>
 ___
