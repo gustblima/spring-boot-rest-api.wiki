@@ -45,7 +45,7 @@ ___
 |---------------|------------------|------------- |
 |`&name=string` | Filter companies by `name` <br> that **contains** the specified value | No|
 |`&page=integer`| Choose Page offset| No|
-|`&size=integer`| Choose Page offset| No|
+|`&size=integer`| Choose Page size| No|
 
 * **Success:**
 
@@ -125,7 +125,7 @@ ___
 |---------------|------------------|------------- |
 |`&id=integer`  | Company Id       | Yes|
 |`&page=integer`| Choose Page offset| No|
-|`&size=integer`| Choose Page offset| No|
+|`&size=integer`| Choose Page size| No|
 
 * **Success:**
 
