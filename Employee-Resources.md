@@ -38,7 +38,7 @@ ___
 |---------------|------------------|------------- |
 |`&job=string`  | Filter employees by `jobTitle`  that **contains** the specified value | No|
 |`&page=integer`| Choose Page offset| No|
-|`&size=integer`| Choose Page offset| No|
+|`&size=integer`| Choose Page size| No|
 
 * **Success:**
 
