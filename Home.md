@@ -6,6 +6,8 @@ Local Test: <br>
 `.\gradlew build` <br>
 `.\gradlew bootRun` <br>
 
+The application will be hosted at localhost:8080
+
 Live Demo: https://rocky-escarpment-41493.herokuapp.com/
 
 
