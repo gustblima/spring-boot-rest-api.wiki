@@ -11,7 +11,7 @@
 | **Params**    |  **Description** | **Required** |
 |---------------|------------------|------------- |
 |`&page=integer`| Choose Page offset| No|
-|`&size=integer`| Choose Page offset| No|
+|`&size=integer`| Choose Page size| No|
 
 * **Success:**
 
@@ -47,7 +47,7 @@ ___
 |---------------|------------------|------------- |
 |`&id=integer`  | Industry Id       | Yes|
 |`&page=integer`| Choose Page offset| No|
-|`&size=integer`| Choose Page offset| No|
+|`&size=integer`| Choose Page size| No|
 
 * **Success:**
 
