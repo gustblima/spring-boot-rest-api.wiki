@@ -36,7 +36,7 @@ ___
 
 | **Params**    |  **Description** | **Required** |
 |---------------|------------------|------------- |
-|`&job=string`  | Filter employees <br> by Job Title| No|
+|`&job=string`  | Filter employees <br> by Job Title that **contains** the specified value | No|
 |`&page=integer`| Choose Page offset| No|
 |`&size=integer`| Choose Page offset| No|
 
