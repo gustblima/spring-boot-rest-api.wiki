@@ -43,7 +43,7 @@ ___
 
 | **Params**    |  **Description** | **Required** |
 |---------------|------------------|------------- |
-|`&name=string` | Filter companies <br> by Name that **contains** that string | No|
+|`&name=string` | Filter companies <br> by Name that **contains** the specified value | No|
 |`&page=integer`| Choose Page offset| No|
 |`&size=integer`| Choose Page offset| No|
 
