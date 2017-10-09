@@ -52,7 +52,7 @@ ___
 * **Success:**
 
   * **Code:** 200 <br>
-    **Content:** ```json {
+    **Content:** ``` {
     "content": [ {
             "id": 1,
             "industryId": 1,
